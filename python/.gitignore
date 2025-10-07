@@ -1,0 +1,22 @@
+ven# Ignore Python virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore environment variable files
+.env
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore build and distribution directories
+build/
+dist/
+*.egg-info/
